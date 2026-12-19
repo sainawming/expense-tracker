@@ -1,5 +1,5 @@
 income = 100000
-expense = 30000
+expense = 50000
 
 balance = income - expense
 
